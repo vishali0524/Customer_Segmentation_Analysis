@@ -1,0 +1,5 @@
+Cluster,Age,AnnualIncome,SpendingScore,PurchaseFrequency,AverageOrderValue,Recency,Customer Count,Percentage (%)
+0,40.24,89373.34,85.88,40.22,146.91,9.56,89,17.8
+1,36.64,45704.88,40.69,14.32,41.72,39.84,152,30.4
+2,59.37,63501.46,32.21,10.86,52.13,51.23,192,38.4
+3,23.28,35254.75,79.49,30.55,48.13,14.73,67,13.4

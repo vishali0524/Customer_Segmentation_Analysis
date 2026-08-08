@@ -1,0 +1,501 @@
+CustomerID,Age,Gender,AnnualIncome,SpendingScore,PurchaseFrequency,AverageOrderValue,TotalPurchaseAmount,Recency,ProductCategory,NumberOfPurchases,WebsiteVisits,CustomerTenure,Cluster,SegmentName
+CUST0001,56,Female,57347,41,8,20.57,164.56,34,Apparel,8,18,44,2,At-Risk / Older Customers
+CUST0002,69,Female,66106,14,9,54.55,490.95,19,Electronics,9,12,58,2,At-Risk / Older Customers
+CUST0003,46,Female,85381,91,58,183.8,10660.4,8,Beauty,58,141,34,0,High-Value Customers
+CUST0004,32,Female,141467,85,40,149.28,5971.2,10,Sports,40,65,46,0,High-Value Customers
+CUST0005,60,Male,36395,31,14,31.85,445.9,29,Sports,14,22,25,2,At-Risk / Older Customers
+CUST0006,25,Male,41175,62,1,56.37,56.37,58,Beauty,1,1,1,1,Budget Customers
+CUST0007,38,Male,39859,34,7,28.33,198.31,23,Home & Garden,7,12,45,1,Budget Customers
+CUST0008,56,Female,84035,42,12,37.42,449.04,52,Home & Garden,12,15,69,2,At-Risk / Older Customers
+CUST0009,36,Male,65557,92,37,138.76,5134.12,12,Apparel,37,53,53,0,High-Value Customers
+CUST0010,40,Male,82780,96,29,168.48,4885.92,12,Home & Garden,29,44,44,0,High-Value Customers
+CUST0011,28,Male,38261,67,34,47.23,1605.82,12,Apparel,34,75,18,3,Young High-Spenders
+CUST0012,28,Male,27956,65,22,59.09,1299.98,8,Apparel,22,51,22,3,Young High-Spenders
+CUST0013,41,Female,48361,100,42,147.1,6178.2,7,Beauty,42,63,52,0,High-Value Customers
+CUST0014,53,Female,69435,41,10,63.01,630.1,54,Apparel,10,23,58,2,At-Risk / Older Customers
+CUST0015,57,Male,49617,14,8,51.15,409.2,42,Apparel,8,18,21,2,At-Risk / Older Customers
+CUST0016,41,Male,45276,45,12,28.33,339.96,42,Sports,12,26,12,1,Budget Customers
+CUST0017,20,Female,39082,62,35,57.09,1998.15,16,Electronics,35,45,17,3,Young High-Spenders
+CUST0018,39,Male,69982,55,5,20.81,104.05,30,Apparel,5,10,24,1,Budget Customers
+CUST0019,19,Male,52764,29,15,28.67,430.05,30,Sports,15,36,7,1,Budget Customers
+CUST0020,41,Male,71535,71,30,181.61,5448.3,6,Home & Garden,30,61,79,0,High-Value Customers
+CUST0021,61,Male,52399,42,10,50.5,505.0,31,Apparel,10,15,25,2,At-Risk / Older Customers
+CUST0022,47,Female,83401,38,20,29.45,589.0,39,Electronics,20,36,45,2,At-Risk / Older Customers
+CUST0023,55,Female,60595,48,12,48.75,585.0,69,Apparel,12,24,79,2,At-Risk / Older Customers
+CUST0024,19,Male,41218,64,26,46.29,1203.54,14,Beauty,26,47,15,3,Young High-Spenders
+CUST0025,38,Male,47665,19,16,49.16,786.56,48,Home & Garden,16,20,36,1,Budget Customers
+CUST0026,50,Female,82508,34,9,26.78,241.02,66,Apparel,9,13,64,2,At-Risk / Older Customers
+CUST0027,29,Female,37715,67,24,65.8,1579.2,14,Electronics,24,53,16,3,Young High-Spenders
+CUST0028,39,Female,90566,85,49,134.52,6591.48,10,Electronics,49,112,42,0,High-Value Customers
+CUST0029,61,Female,38482,35,16,32.82,525.12,58,Sports,16,20,13,2,At-Risk / Older Customers
+CUST0030,42,Male,42196,33,22,42.95,944.9,55,Apparel,22,53,6,1,Budget Customers
+CUST0031,66,Male,49005,53,15,55.98,839.7,32,Home & Garden,15,23,40,2,At-Risk / Older Customers
+CUST0032,44,Female,79483,34,12,61.8,741.6,63,Electronics,12,24,17,2,At-Risk / Older Customers
+CUST0033,59,Male,63697,27,5,41.63,208.15,44,Home & Garden,5,10,44,2,At-Risk / Older Customers
+CUST0034,45,Female,44479,43,22,25.02,550.44,54,Sports,22,49,21,1,Budget Customers
+CUST0035,33,Female,89010,91,28,161.47,4521.16,10,Home & Garden,28,67,53,0,High-Value Customers
+CUST0036,32,Female,49337,76,11,32.04,352.44,30,Electronics,11,16,17,1,Budget Customers
+CUST0037,64,Male,35439,57,22,31.44,691.68,27,Home & Garden,22,50,29,2,At-Risk / Older Customers
+CUST0038,68,Female,36716,49,16,17.26,276.16,63,Beauty,16,20,45,2,At-Risk / Older Customers
+CUST0039,61,Male,35808,34,16,45.02,720.32,49,Apparel,16,33,48,2,At-Risk / Older Customers
+CUST0040,69,Female,67345,22,5,45.38,226.9,59,Beauty,5,10,95,2,At-Risk / Older Customers
+CUST0041,20,Female,37235,43,14,57.83,809.62,77,Home & Garden,14,28,17,1,Budget Customers
+CUST0042,54,Male,62658,40,12,96.93,1163.16,68,Beauty,12,17,52,2,At-Risk / Older Customers
+CUST0043,68,Female,78859,41,12,70.15,841.8,76,Home & Garden,12,27,83,2,At-Risk / Older Customers
+CUST0044,24,Female,48821,86,29,52.2,1513.8,21,Electronics,29,38,7,3,Young High-Spenders
+CUST0045,38,Male,97373,81,40,188.35,7534.0,10,Apparel,40,47,48,0,High-Value Customers
+CUST0046,26,Male,21401,87,33,82.45,2720.85,13,Electronics,33,69,13,3,Young High-Spenders
+CUST0047,56,Male,73740,45,9,65.58,590.22,69,Sports,9,15,63,2,At-Risk / Older Customers
+CUST0048,35,Male,81071,86,50,119.2,5960.0,10,Beauty,50,114,39,0,High-Value Customers
+CUST0049,21,Male,62925,17,12,45.66,547.92,63,Home & Garden,12,19,23,1,Budget Customers
+CUST0050,42,Female,78896,100,25,84.04,2101.0,11,Apparel,25,33,41,0,High-Value Customers
+CUST0051,31,Male,69575,92,42,133.08,5589.36,4,Electronics,42,95,58,0,High-Value Customers
+CUST0052,67,Male,79753,29,15,38.6,579.0,37,Beauty,15,28,46,2,At-Risk / Older Customers
+CUST0053,26,Female,34544,82,28,55.28,1547.84,8,Apparel,28,38,20,3,Young High-Spenders
+CUST0054,43,Male,43767,56,16,46.85,749.6,48,Electronics,16,33,29,1,Budget Customers
+CUST0055,19,Female,54640,59,15,50.64,759.6,38,Home & Garden,15,27,41,1,Budget Customers
+CUST0056,37,Male,34854,67,14,18.54,259.56,41,Electronics,14,27,15,1,Budget Customers
+CUST0057,45,Male,106812,78,35,93.31,3265.85,8,Apparel,35,61,18,0,High-Value Customers
+CUST0058,64,Female,21241,51,18,46.38,834.84,25,Apparel,18,40,23,1,Budget Customers
+CUST0059,24,Female,34963,68,37,63.16,2336.92,13,Electronics,37,83,12,3,Young High-Spenders
+CUST0060,61,Female,73125,9,9,46.36,417.24,44,Sports,9,18,54,2,At-Risk / Older Customers
+CUST0061,25,Female,71965,49,12,48.59,583.08,60,Electronics,12,14,35,1,Budget Customers
+CUST0062,64,Female,45894,30,18,45.9,826.2,53,Electronics,18,40,31,2,At-Risk / Older Customers
+CUST0063,52,Male,85743,24,13,63.95,831.35,91,Electronics,13,26,46,2,At-Risk / Older Customers
+CUST0064,31,Male,71039,42,11,32.74,360.14,35,Beauty,11,22,29,1,Budget Customers
+CUST0065,34,Female,52842,31,14,72.13,1009.82,65,Apparel,14,22,29,1,Budget Customers
+CUST0066,53,Female,45570,41,18,24.66,443.88,36,Home & Garden,18,41,3,1,Budget Customers
+CUST0067,67,Female,75988,36,8,91.48,731.84,41,Electronics,8,16,30,2,At-Risk / Older Customers
+CUST0068,57,Male,73366,40,15,50.82,762.3,76,Electronics,15,18,59,2,At-Risk / Older Customers
+CUST0069,21,Male,33273,88,33,26.35,869.55,22,Apparel,33,55,20,3,Young High-Spenders
+CUST0070,19,Female,28744,83,32,53.91,1725.12,12,Beauty,32,74,7,3,Young High-Spenders
+CUST0071,23,Male,34744,91,32,44.44,1422.08,18,Beauty,32,37,1,3,Young High-Spenders
+CUST0072,59,Female,62231,13,13,23.2,301.6,20,Electronics,13,31,37,2,At-Risk / Older Customers
+CUST0073,21,Female,37984,45,14,47.16,660.24,41,Apparel,14,28,8,1,Budget Customers
+CUST0074,46,Male,109925,80,24,137.16,3291.84,16,Sports,24,47,58,0,High-Value Customers
+CUST0075,35,Female,39770,34,13,71.15,924.95,45,Apparel,13,19,29,1,Budget Customers
+CUST0076,43,Female,110605,87,37,144.11,5332.07,9,Beauty,37,53,47,0,High-Value Customers
+CUST0077,61,Male,55914,40,18,38.79,698.22,41,Electronics,18,43,1,2,At-Risk / Older Customers
+CUST0078,51,Female,83744,33,12,10.0,120.0,91,Sports,12,18,57,2,At-Risk / Older Customers
+CUST0079,27,Female,46081,69,33,34.2,1128.6,11,Beauty,33,72,23,3,Young High-Spenders
+CUST0080,53,Female,67139,32,12,69.91,838.92,62,Sports,12,19,67,2,At-Risk / Older Customers
+CUST0081,31,Male,81051,39,16,55.76,892.16,56,Home & Garden,16,20,38,1,Budget Customers
+CUST0082,48,Female,102774,73,56,115.61,6474.16,11,Apparel,56,62,38,0,High-Value Customers
+CUST0083,65,Male,69037,33,10,68.44,684.4,84,Sports,10,18,69,2,At-Risk / Older Customers
+CUST0084,32,Male,41337,54,20,21.59,431.8,48,Apparel,20,49,32,1,Budget Customers
+CUST0085,25,Female,32024,93,29,51.88,1504.52,14,Apparel,29,46,12,3,Young High-Spenders
+CUST0086,31,Male,68074,70,55,124.59,6852.45,6,Home & Garden,55,88,22,0,High-Value Customers
+CUST0087,40,Male,35415,20,23,55.15,1268.45,29,Beauty,23,36,51,1,Budget Customers
+CUST0088,57,Female,84726,26,2,105.82,211.64,39,Sports,2,3,27,2,At-Risk / Older Customers
+CUST0089,38,Female,110451,100,53,166.92,8846.76,12,Electronics,53,90,58,0,High-Value Customers
+CUST0090,33,Female,105178,87,41,148.12,6072.92,6,Beauty,41,95,44,0,High-Value Customers
+CUST0091,62,Female,44605,29,7,37.93,265.51,62,Home & Garden,7,12,87,2,At-Risk / Older Customers
+CUST0092,35,Male,58774,16,10,54.11,541.1,25,Electronics,10,18,21,1,Budget Customers
+CUST0093,64,Male,53250,25,15,19.99,299.85,30,Apparel,15,19,27,2,At-Risk / Older Customers
+CUST0094,41,Male,58140,89,39,166.57,6496.23,10,Apparel,39,96,64,0,High-Value Customers
+CUST0095,43,Female,92504,80,41,166.3,6818.3,10,Apparel,41,59,48,0,High-Value Customers
+CUST0096,42,Female,75960,78,25,202.49,5062.25,5,Sports,25,30,39,0,High-Value Customers
+CUST0097,62,Female,34223,53,13,58.72,763.36,29,Home & Garden,13,26,27,2,At-Risk / Older Customers
+CUST0098,58,Female,57469,51,6,66.2,397.2,69,Home & Garden,6,11,68,2,At-Risk / Older Customers
+CUST0099,46,Male,42220,38,15,37.79,566.85,54,Sports,15,25,50,1,Budget Customers
+CUST0100,32,Female,36637,19,14,78.7,1101.8,27,Apparel,14,23,43,1,Budget Customers
+CUST0101,62,Male,95165,24,11,92.57,1018.27,54,Beauty,11,24,55,2,At-Risk / Older Customers
+CUST0102,18,Female,36274,24,11,21.64,238.04,40,Apparel,11,15,14,1,Budget Customers
+CUST0103,42,Male,48506,16,16,52.5,840.0,10,Beauty,16,35,28,1,Budget Customers
+CUST0104,24,Female,47276,67,38,56.29,2139.02,11,Electronics,38,76,11,3,Young High-Spenders
+CUST0105,26,Male,40583,80,32,36.19,1158.08,15,Sports,32,53,3,3,Young High-Spenders
+CUST0106,41,Male,43331,26,11,58.54,643.94,56,Electronics,11,19,31,1,Budget Customers
+CUST0107,18,Male,24076,76,36,52.13,1876.68,26,Apparel,36,52,14,3,Young High-Spenders
+CUST0108,61,Female,72880,26,10,56.95,569.5,70,Beauty,10,21,79,2,At-Risk / Older Customers
+CUST0109,25,Female,27140,66,20,57.62,1152.4,9,Apparel,20,36,1,3,Young High-Spenders
+CUST0110,41,Male,50828,77,14,52.58,736.12,41,Home & Garden,14,21,22,1,Budget Customers
+CUST0111,28,Male,58786,35,16,44.83,717.28,29,Apparel,16,30,35,1,Budget Customers
+CUST0112,68,Female,67375,22,11,42.03,462.33,60,Home & Garden,11,27,59,2,At-Risk / Older Customers
+CUST0113,34,Male,61288,47,14,52.27,731.78,60,Electronics,14,23,30,1,Budget Customers
+CUST0114,25,Female,35103,66,24,45.42,1090.08,11,Electronics,24,57,10,3,Young High-Spenders
+CUST0115,52,Female,45849,47,14,47.3,662.2,40,Apparel,14,22,1,1,Budget Customers
+CUST0116,52,Male,30909,37,8,49.0,392.0,62,Apparel,8,9,38,2,At-Risk / Older Customers
+CUST0117,50,Male,66798,44,10,53.26,532.6,50,Electronics,10,13,53,2,At-Risk / Older Customers
+CUST0118,22,Female,39177,42,15,40.05,600.75,46,Apparel,15,25,38,1,Budget Customers
+CUST0119,59,Male,59243,17,2,54.01,108.02,19,Apparel,2,2,21,2,At-Risk / Older Customers
+CUST0120,56,Male,52448,11,11,75.18,826.98,51,Electronics,11,12,8,2,At-Risk / Older Customers
+CUST0121,58,Female,36806,45,7,42.75,299.25,39,Home & Garden,7,16,30,2,At-Risk / Older Customers
+CUST0122,45,Female,46793,25,20,37.62,752.4,39,Beauty,20,45,12,1,Budget Customers
+CUST0123,24,Female,38350,26,14,65.68,919.52,19,Electronics,14,29,4,1,Budget Customers
+CUST0124,26,Female,49711,77,26,65.6,1705.6,11,Home & Garden,26,34,22,3,Young High-Spenders
+CUST0125,25,Male,41779,75,40,40.91,1636.4,18,Home & Garden,40,50,13,3,Young High-Spenders
+CUST0126,29,Male,48017,95,30,38.7,1161.0,17,Apparel,30,35,7,3,Young High-Spenders
+CUST0127,51,Female,100200,31,8,63.69,509.52,39,Home & Garden,8,16,40,2,At-Risk / Older Customers
+CUST0128,50,Female,63006,30,9,48.05,432.45,57,Apparel,9,21,32,2,At-Risk / Older Customers
+CUST0129,65,Male,59940,28,7,62.52,437.64,35,Apparel,7,11,20,2,At-Risk / Older Customers
+CUST0130,40,Female,64922,48,17,72.48,1232.16,30,Electronics,17,21,35,1,Budget Customers
+CUST0131,41,Male,91140,87,55,165.24,9088.2,12,Home & Garden,55,99,60,0,High-Value Customers
+CUST0132,54,Female,64525,21,6,20.67,124.02,90,Home & Garden,6,9,37,2,At-Risk / Older Customers
+CUST0133,52,Male,41681,35,16,52.24,835.84,52,Electronics,16,25,17,2,At-Risk / Older Customers
+CUST0134,61,Male,42493,44,13,64.11,833.43,47,Apparel,13,25,32,2,At-Risk / Older Customers
+CUST0135,57,Male,79943,41,10,34.06,340.6,65,Sports,10,21,46,2,At-Risk / Older Customers
+CUST0136,39,Male,79427,90,52,150.64,7833.28,11,Apparel,52,65,68,0,High-Value Customers
+CUST0137,44,Male,94815,100,45,97.18,4373.1,13,Apparel,45,51,52,0,High-Value Customers
+CUST0138,52,Female,64346,50,14,21.64,302.96,36,Sports,14,34,13,2,At-Risk / Older Customers
+CUST0139,18,Female,36292,48,23,45.92,1056.16,22,Home & Garden,23,32,29,3,Young High-Spenders
+CUST0140,52,Female,87949,23,9,60.29,542.61,48,Home & Garden,9,10,72,2,At-Risk / Older Customers
+CUST0141,54,Female,68185,34,7,51.25,358.75,70,Beauty,7,9,52,2,At-Risk / Older Customers
+CUST0142,64,Male,95904,26,10,78.65,786.5,38,Beauty,10,11,24,2,At-Risk / Older Customers
+CUST0143,31,Male,59486,97,34,226.75,7709.5,7,Apparel,34,56,50,0,High-Value Customers
+CUST0144,20,Female,68131,70,25,58.13,1453.25,55,Apparel,25,55,31,1,Budget Customers
+CUST0145,18,Male,42783,74,25,49.95,1248.75,14,Apparel,25,39,9,3,Young High-Spenders
+CUST0146,22,Female,41963,89,30,72.16,2164.8,9,Sports,30,51,10,3,Young High-Spenders
+CUST0147,43,Male,34247,12,14,38.17,534.38,62,Home & Garden,14,28,31,1,Budget Customers
+CUST0148,31,Female,29637,67,21,48.73,1023.33,36,Electronics,21,38,12,1,Budget Customers
+CUST0149,56,Male,64416,40,15,90.86,1362.9,52,Beauty,15,34,37,2,At-Risk / Older Customers
+CUST0150,44,Female,92817,67,43,145.57,6259.51,8,Apparel,43,99,28,0,High-Value Customers
+CUST0151,26,Female,52704,32,9,10.0,90.0,39,Electronics,9,10,45,1,Budget Customers
+CUST0152,32,Female,69918,33,11,47.03,517.33,25,Apparel,11,24,27,1,Budget Customers
+CUST0153,32,Male,105321,97,38,143.89,5467.82,6,Apparel,38,66,38,0,High-Value Customers
+CUST0154,43,Female,41602,45,19,27.95,531.05,62,Beauty,19,47,20,1,Budget Customers
+CUST0155,59,Female,69679,22,2,77.68,155.36,71,Electronics,2,3,54,2,At-Risk / Older Customers
+CUST0156,30,Female,91339,90,24,134.13,3219.12,13,Beauty,24,59,32,0,High-Value Customers
+CUST0157,68,Female,74403,16,11,59.29,652.19,35,Home & Garden,11,23,83,2,At-Risk / Older Customers
+CUST0158,49,Female,33981,27,16,57.23,915.68,24,Electronics,16,23,24,1,Budget Customers
+CUST0159,56,Male,76432,36,10,52.66,526.6,47,Sports,10,18,61,2,At-Risk / Older Customers
+CUST0160,66,Female,53917,1,11,78.08,858.88,24,Apparel,11,27,39,2,At-Risk / Older Customers
+CUST0161,69,Female,79287,50,10,45.44,454.4,57,Apparel,10,23,87,2,At-Risk / Older Customers
+CUST0162,49,Female,35310,28,12,25.7,308.4,41,Apparel,12,14,43,1,Budget Customers
+CUST0163,21,Male,38230,77,28,26.55,743.4,19,Beauty,28,58,11,3,Young High-Spenders
+CUST0164,47,Male,42292,87,16,28.72,459.52,33,Apparel,16,25,37,1,Budget Customers
+CUST0165,54,Female,46699,18,19,29.98,569.62,68,Electronics,19,21,36,2,At-Risk / Older Customers
+CUST0166,40,Female,81053,97,40,175.58,7023.2,11,Electronics,40,66,37,0,High-Value Customers
+CUST0167,56,Male,60346,40,8,51.93,415.44,45,Apparel,8,11,68,2,At-Risk / Older Customers
+CUST0168,62,Female,75937,23,15,61.18,917.7,38,Beauty,15,33,29,2,At-Risk / Older Customers
+CUST0169,32,Male,68752,89,38,179.57,6823.66,14,Apparel,38,59,79,0,High-Value Customers
+CUST0170,60,Male,78694,33,10,52.94,529.4,65,Electronics,10,22,54,2,At-Risk / Older Customers
+CUST0171,46,Male,47526,59,9,57.1,513.9,59,Electronics,9,9,22,1,Budget Customers
+CUST0172,53,Male,38172,23,13,59.54,774.02,45,Apparel,13,19,49,2,At-Risk / Older Customers
+CUST0173,30,Female,106812,90,37,139.0,5143.0,8,Sports,37,53,36,0,High-Value Customers
+CUST0174,49,Male,69230,35,21,62.82,1319.22,54,Apparel,21,29,18,2,At-Risk / Older Customers
+CUST0175,24,Female,51055,39,10,44.87,448.7,22,Sports,10,11,38,1,Budget Customers
+CUST0176,68,Female,63030,32,10,54.82,548.2,68,Apparel,10,13,50,2,At-Risk / Older Customers
+CUST0177,39,Female,107425,71,41,208.17,8534.97,5,Electronics,41,76,39,0,High-Value Customers
+CUST0178,45,Female,100278,86,43,164.68,7081.24,12,Beauty,43,64,61,0,High-Value Customers
+CUST0179,19,Male,39098,77,33,78.5,2590.5,14,Apparel,33,55,6,3,Young High-Spenders
+CUST0180,59,Female,86606,28,3,76.95,230.85,51,Home & Garden,3,4,58,2,At-Risk / Older Customers
+CUST0181,62,Female,49979,42,18,33.47,602.46,47,Sports,18,41,20,2,At-Risk / Older Customers
+CUST0182,23,Male,56082,49,10,56.29,562.9,31,Electronics,10,23,33,1,Budget Customers
+CUST0183,45,Female,50509,67,13,34.76,451.88,39,Electronics,13,23,20,1,Budget Customers
+CUST0184,45,Female,105998,68,29,117.97,3421.13,13,Home & Garden,29,45,68,0,High-Value Customers
+CUST0185,61,Female,68433,28,10,83.24,832.4,46,Apparel,10,12,64,2,At-Risk / Older Customers
+CUST0186,61,Female,84627,35,10,80.02,800.2,19,Electronics,10,24,73,2,At-Risk / Older Customers
+CUST0187,37,Female,35188,12,17,60.6,1030.2,37,Electronics,17,20,35,1,Budget Customers
+CUST0188,47,Male,122245,98,56,172.26,9646.56,10,Electronics,56,84,28,0,High-Value Customers
+CUST0189,28,Female,32539,71,40,47.36,1894.4,15,Beauty,40,60,15,3,Young High-Spenders
+CUST0190,45,Female,90872,100,33,155.84,5142.72,7,Electronics,33,51,32,0,High-Value Customers
+CUST0191,42,Male,77764,84,35,129.23,4523.05,4,Apparel,35,46,47,0,High-Value Customers
+CUST0192,56,Male,47429,37,10,30.85,308.5,55,Home & Garden,10,21,44,2,At-Risk / Older Customers
+CUST0193,50,Male,74787,43,4,62.3,249.2,57,Apparel,4,5,73,2,At-Risk / Older Customers
+CUST0194,18,Female,48197,28,13,28.06,364.78,56,Electronics,13,25,24,1,Budget Customers
+CUST0195,44,Female,128023,84,32,104.59,3346.88,2,Beauty,32,40,28,0,High-Value Customers
+CUST0196,69,Male,49006,47,7,53.43,374.01,32,Electronics,7,8,25,2,At-Risk / Older Customers
+CUST0197,30,Female,69183,53,13,26.63,346.19,7,Beauty,13,30,15,1,Budget Customers
+CUST0198,58,Male,66833,20,9,61.54,553.86,56,Beauty,9,12,46,2,At-Risk / Older Customers
+CUST0199,20,Female,47529,46,9,61.16,550.44,38,Apparel,9,20,24,1,Budget Customers
+CUST0200,56,Female,55623,43,19,44.31,841.89,30,Apparel,19,35,28,2,At-Risk / Older Customers
+CUST0201,23,Female,27844,41,14,36.88,516.32,38,Apparel,14,16,1,1,Budget Customers
+CUST0202,25,Male,36769,41,15,24.58,368.7,58,Apparel,15,36,13,1,Budget Customers
+CUST0203,44,Male,59541,46,11,66.63,732.93,22,Beauty,11,15,35,1,Budget Customers
+CUST0204,26,Male,45005,73,36,46.25,1665.0,16,Beauty,36,82,13,3,Young High-Spenders
+CUST0205,54,Male,67985,38,12,25.03,300.36,79,Apparel,12,16,26,2,At-Risk / Older Customers
+CUST0206,50,Female,85488,41,6,51.78,310.68,43,Home & Garden,6,13,55,2,At-Risk / Older Customers
+CUST0207,68,Female,65379,37,13,87.91,1142.83,51,Sports,13,14,55,2,At-Risk / Older Customers
+CUST0208,59,Female,44748,21,12,92.31,1107.72,41,Sports,12,21,48,2,At-Risk / Older Customers
+CUST0209,61,Female,69603,32,7,68.48,479.36,52,Apparel,7,15,59,2,At-Risk / Older Customers
+CUST0210,41,Female,53194,40,12,38.36,460.32,38,Apparel,12,28,19,1,Budget Customers
+CUST0211,32,Female,84824,100,45,141.14,6351.3,12,Apparel,45,106,43,0,High-Value Customers
+CUST0212,49,Female,62596,45,14,46.72,654.08,16,Sports,14,31,10,1,Budget Customers
+CUST0213,49,Female,66121,86,57,216.94,12365.58,12,Electronics,57,133,54,0,High-Value Customers
+CUST0214,41,Male,53978,79,32,131.37,4203.84,9,Home & Garden,32,44,42,0,High-Value Customers
+CUST0215,58,Male,15310,51,9,43.59,392.31,71,Apparel,9,13,12,2,At-Risk / Older Customers
+CUST0216,69,Male,15000,35,20,69.38,1387.6,21,Apparel,20,30,29,2,At-Risk / Older Customers
+CUST0217,66,Female,63020,28,17,29.94,508.98,63,Apparel,17,27,69,2,At-Risk / Older Customers
+CUST0218,66,Female,61286,41,16,34.13,546.08,44,Sports,16,26,19,2,At-Risk / Older Customers
+CUST0219,69,Male,79323,26,11,59.41,653.51,76,Electronics,11,20,58,2,At-Risk / Older Customers
+CUST0220,29,Female,17269,92,25,40.19,1004.75,12,Home & Garden,25,33,20,3,Young High-Spenders
+CUST0221,56,Female,15000,87,20,43.35,867.0,39,Electronics,20,41,27,1,Budget Customers
+CUST0222,19,Male,40211,86,32,51.34,1642.88,14,Electronics,32,42,11,3,Young High-Spenders
+CUST0223,20,Male,33050,91,32,10.0,320.0,18,Apparel,32,49,13,3,Young High-Spenders
+CUST0224,66,Female,44719,34,20,54.21,1084.2,28,Apparel,20,36,28,2,At-Risk / Older Customers
+CUST0225,54,Female,55425,16,8,77.25,618.0,74,Apparel,8,17,70,2,At-Risk / Older Customers
+CUST0226,66,Female,80876,35,8,68.64,549.12,72,Apparel,8,17,75,2,At-Risk / Older Customers
+CUST0227,34,Female,62833,50,16,56.05,896.8,39,Electronics,16,32,13,1,Budget Customers
+CUST0228,66,Female,42553,28,11,37.83,416.13,28,Apparel,11,14,20,2,At-Risk / Older Customers
+CUST0229,19,Female,16063,82,30,37.74,1132.2,18,Sports,30,55,17,3,Young High-Spenders
+CUST0230,19,Female,20886,28,11,25.9,284.9,52,Sports,11,13,21,1,Budget Customers
+CUST0231,45,Female,84709,64,46,112.82,5189.72,10,Apparel,46,74,51,0,High-Value Customers
+CUST0232,40,Male,117213,71,9,155.52,1399.68,17,Home & Garden,9,15,62,0,High-Value Customers
+CUST0233,54,Male,73144,25,12,40.53,486.36,67,Sports,12,13,70,2,At-Risk / Older Customers
+CUST0234,49,Male,60903,81,16,32.37,517.92,39,Electronics,16,23,2,1,Budget Customers
+CUST0235,50,Female,59579,25,8,63.05,504.4,47,Beauty,8,19,82,2,At-Risk / Older Customers
+CUST0236,18,Female,35002,79,28,52.33,1465.24,19,Sports,28,68,6,3,Young High-Spenders
+CUST0237,36,Female,35128,35,8,27.71,221.68,32,Electronics,8,12,34,1,Budget Customers
+CUST0238,19,Male,37625,81,34,47.94,1629.96,16,Electronics,34,39,11,3,Young High-Spenders
+CUST0239,61,Male,73980,24,2,57.31,114.62,81,Sports,2,2,78,2,At-Risk / Older Customers
+CUST0240,43,Male,59480,58,15,42.96,644.4,30,Apparel,15,24,20,1,Budget Customers
+CUST0241,49,Male,102315,97,38,136.49,5186.62,10,Electronics,38,92,55,0,High-Value Customers
+CUST0242,23,Female,20561,57,27,31.69,855.63,12,Apparel,27,35,11,3,Young High-Spenders
+CUST0243,49,Male,38201,61,16,44.51,712.16,49,Apparel,16,34,10,1,Budget Customers
+CUST0244,21,Male,60586,38,18,23.92,430.56,16,Home & Garden,18,22,33,1,Budget Customers
+CUST0245,28,Female,38764,70,25,66.88,1672.0,9,Home & Garden,25,61,21,3,Young High-Spenders
+CUST0246,34,Male,31490,49,13,49.05,637.65,31,Sports,13,21,22,1,Budget Customers
+CUST0247,55,Female,70613,19,12,49.74,596.88,56,Apparel,12,26,40,2,At-Risk / Older Customers
+CUST0248,41,Female,38753,83,64,173.54,11106.56,9,Apparel,64,101,44,0,High-Value Customers
+CUST0249,22,Male,45336,48,9,56.71,510.39,50,Apparel,9,17,32,1,Budget Customers
+CUST0250,69,Female,76577,30,12,71.84,862.08,54,Apparel,12,16,48,2,At-Risk / Older Customers
+CUST0251,51,Female,71527,45,6,30.65,183.9,62,Electronics,6,7,61,2,At-Risk / Older Customers
+CUST0252,23,Female,47600,43,13,62.35,810.55,15,Sports,13,31,14,1,Budget Customers
+CUST0253,39,Male,87934,68,38,199.84,7593.92,10,Beauty,38,90,50,0,High-Value Customers
+CUST0254,28,Female,22398,73,28,45.23,1266.44,21,Apparel,28,65,15,3,Young High-Spenders
+CUST0255,65,Female,28328,43,17,57.1,970.7,63,Home & Garden,17,33,11,2,At-Risk / Older Customers
+CUST0256,33,Male,32837,21,13,47.0,611.0,54,Electronics,13,29,23,1,Budget Customers
+CUST0257,50,Male,65202,31,7,101.79,712.53,35,Apparel,7,8,63,2,At-Risk / Older Customers
+CUST0258,26,Female,55236,80,29,44.64,1294.56,14,Home & Garden,29,45,20,3,Young High-Spenders
+CUST0259,23,Female,15000,95,22,46.0,1012.0,12,Apparel,22,33,15,3,Young High-Spenders
+CUST0260,33,Male,21028,46,25,19.55,488.75,42,Sports,25,49,16,1,Budget Customers
+CUST0261,46,Female,51388,40,11,47.32,520.52,67,Home & Garden,11,17,21,2,At-Risk / Older Customers
+CUST0262,20,Male,55796,20,10,47.09,470.9,62,Apparel,10,13,28,1,Budget Customers
+CUST0263,37,Male,83738,84,27,168.14,4539.78,13,Beauty,27,52,42,0,High-Value Customers
+CUST0264,53,Male,62949,32,8,58.68,469.44,91,Electronics,8,17,55,2,At-Risk / Older Customers
+CUST0265,36,Male,39624,30,18,37.28,671.04,30,Apparel,18,29,39,1,Budget Customers
+CUST0266,43,Male,66294,30,5,55.11,275.55,29,Apparel,5,6,33,1,Budget Customers
+CUST0267,20,Male,15448,53,8,50.96,407.68,40,Apparel,8,11,12,1,Budget Customers
+CUST0268,36,Female,38894,50,15,48.77,731.55,69,Beauty,15,21,5,1,Budget Customers
+CUST0269,37,Male,69258,41,10,20.05,200.5,37,Apparel,10,15,35,1,Budget Customers
+CUST0270,49,Male,87449,100,25,149.64,3741.0,4,Beauty,25,49,52,0,High-Value Customers
+CUST0271,24,Female,58303,33,1,42.98,42.98,46,Home & Garden,1,1,28,1,Budget Customers
+CUST0272,69,Male,88536,19,12,83.85,1006.2,33,Apparel,12,24,66,2,At-Risk / Older Customers
+CUST0273,58,Female,37437,38,16,32.69,523.04,29,Beauty,16,25,24,1,Budget Customers
+CUST0274,50,Male,28691,23,18,22.77,409.86,49,Electronics,18,40,29,1,Budget Customers
+CUST0275,57,Male,44112,23,13,40.38,524.94,53,Electronics,13,18,69,2,At-Risk / Older Customers
+CUST0276,56,Male,81750,27,8,88.45,707.6,86,Apparel,8,14,79,2,At-Risk / Older Customers
+CUST0277,35,Male,91706,76,31,165.68,5136.08,11,Apparel,31,68,64,0,High-Value Customers
+CUST0278,57,Male,79756,14,13,40.04,520.52,54,Electronics,13,17,65,2,At-Risk / Older Customers
+CUST0279,18,Male,54956,100,33,47.25,1559.25,17,Home & Garden,33,41,17,3,Young High-Spenders
+CUST0280,28,Male,40189,66,16,47.47,759.52,49,Apparel,16,37,29,1,Budget Customers
+CUST0281,45,Male,57584,30,12,23.5,282.0,46,Apparel,12,18,33,1,Budget Customers
+CUST0282,42,Male,99155,100,39,170.06,6632.34,5,Sports,39,80,43,0,High-Value Customers
+CUST0283,67,Male,55433,52,13,38.93,506.09,17,Home & Garden,13,14,19,2,At-Risk / Older Customers
+CUST0284,40,Male,107807,90,45,151.49,6817.05,10,Beauty,45,92,40,0,High-Value Customers
+CUST0285,48,Female,103976,89,44,134.22,5905.68,1,Electronics,44,67,61,0,High-Value Customers
+CUST0286,47,Female,37817,27,18,34.12,614.16,55,Home & Garden,18,21,31,1,Budget Customers
+CUST0287,59,Male,55253,19,21,43.92,922.32,34,Beauty,21,41,25,2,At-Risk / Older Customers
+CUST0288,52,Female,43356,34,6,32.95,197.7,37,Home & Garden,6,8,82,1,Budget Customers
+CUST0289,24,Female,28707,95,27,24.39,658.53,9,Home & Garden,27,44,19,3,Young High-Spenders
+CUST0290,33,Male,86882,79,41,165.05,6767.05,14,Apparel,41,49,65,0,High-Value Customers
+CUST0291,43,Female,82804,71,35,157.81,5523.35,6,Electronics,35,45,36,0,High-Value Customers
+CUST0292,65,Female,50156,39,15,28.62,429.3,36,Apparel,15,22,12,2,At-Risk / Older Customers
+CUST0293,69,Male,58352,55,5,26.06,130.3,17,Apparel,5,6,16,2,At-Risk / Older Customers
+CUST0294,66,Male,68748,15,7,39.92,279.44,63,Beauty,7,16,61,2,At-Risk / Older Customers
+CUST0295,19,Female,34173,42,12,35.93,431.16,65,Electronics,12,13,40,1,Budget Customers
+CUST0296,18,Female,22004,88,34,32.78,1114.52,19,Sports,34,60,21,3,Young High-Spenders
+CUST0297,65,Male,53161,20,13,65.43,850.59,68,Sports,13,16,66,2,At-Risk / Older Customers
+CUST0298,29,Male,38906,66,35,67.54,2363.9,13,Electronics,35,53,11,3,Young High-Spenders
+CUST0299,22,Male,19688,85,32,49.07,1570.24,20,Apparel,32,76,9,3,Young High-Spenders
+CUST0300,54,Female,53469,24,14,37.38,523.32,43,Beauty,14,18,19,2,At-Risk / Older Customers
+CUST0301,49,Female,43027,52,12,15.9,190.8,66,Sports,12,29,40,1,Budget Customers
+CUST0302,26,Male,22077,86,27,53.95,1456.65,16,Apparel,27,37,10,3,Young High-Spenders
+CUST0303,58,Male,33243,29,10,27.52,275.2,38,Apparel,10,21,15,2,At-Risk / Older Customers
+CUST0304,52,Female,80230,44,8,64.79,518.32,67,Apparel,8,14,69,2,At-Risk / Older Customers
+CUST0305,36,Male,91519,92,44,112.87,4966.28,13,Home & Garden,44,102,58,0,High-Value Customers
+CUST0306,65,Male,58550,30,12,55.81,669.72,76,Apparel,12,22,107,2,At-Risk / Older Customers
+CUST0307,33,Female,74280,71,43,171.65,7380.95,9,Home & Garden,43,79,65,0,High-Value Customers
+CUST0308,20,Female,24920,50,11,65.79,723.69,69,Electronics,11,15,14,1,Budget Customers
+CUST0309,37,Female,36756,52,13,39.32,511.16,40,Electronics,13,17,1,1,Budget Customers
+CUST0310,41,Female,44792,29,12,61.65,739.8,21,Apparel,12,28,33,1,Budget Customers
+CUST0311,50,Male,40815,35,18,45.1,811.8,48,Apparel,18,28,35,1,Budget Customers
+CUST0312,41,Male,83373,78,29,125.24,3631.96,21,Apparel,29,47,62,0,High-Value Customers
+CUST0313,69,Female,49733,16,11,70.95,780.45,68,Apparel,11,23,54,2,At-Risk / Older Customers
+CUST0314,28,Male,33745,83,30,16.71,501.3,13,Apparel,30,47,6,3,Young High-Spenders
+CUST0315,66,Male,47628,84,16,35.3,564.8,53,Electronics,16,38,29,2,At-Risk / Older Customers
+CUST0316,25,Male,51301,49,25,23.04,576.0,47,Apparel,25,53,12,1,Budget Customers
+CUST0317,53,Male,78332,20,8,54.1,432.8,74,Sports,8,15,78,2,At-Risk / Older Customers
+CUST0318,55,Male,26314,40,11,21.12,232.32,36,Apparel,11,25,20,1,Budget Customers
+CUST0319,57,Male,106400,34,5,48.7,243.5,75,Apparel,5,5,101,2,At-Risk / Older Customers
+CUST0320,37,Male,21210,11,24,45.84,1100.16,26,Home & Garden,24,35,30,1,Budget Customers
+CUST0321,52,Male,15000,40,16,53.86,861.76,24,Sports,16,28,25,1,Budget Customers
+CUST0322,65,Female,31118,43,10,33.88,338.8,25,Electronics,10,14,31,2,At-Risk / Older Customers
+CUST0323,42,Female,57876,36,15,18.27,274.05,35,Home & Garden,15,32,23,1,Budget Customers
+CUST0324,52,Female,84311,23,22,54.95,1208.9,44,Home & Garden,22,52,45,2,At-Risk / Older Customers
+CUST0325,42,Female,97442,88,39,186.71,7281.69,14,Home & Garden,39,66,40,0,High-Value Customers
+CUST0326,46,Female,25211,36,10,39.05,390.5,58,Electronics,10,15,18,1,Budget Customers
+CUST0327,35,Male,89143,85,48,82.59,3964.32,7,Home & Garden,48,117,50,0,High-Value Customers
+CUST0328,63,Female,63001,32,5,49.3,246.5,30,Electronics,5,8,9,2,At-Risk / Older Customers
+CUST0329,35,Female,35634,37,11,10.0,110.0,53,Home & Garden,11,19,39,1,Budget Customers
+CUST0330,19,Female,54772,22,13,39.9,518.7,48,Home & Garden,13,20,32,1,Budget Customers
+CUST0331,52,Male,33987,41,17,61.84,1051.28,50,Electronics,17,40,33,1,Budget Customers
+CUST0332,33,Male,91676,99,44,124.17,5463.48,15,Beauty,44,83,56,0,High-Value Customers
+CUST0333,58,Male,38354,32,16,46.95,751.2,42,Electronics,16,34,27,2,At-Risk / Older Customers
+CUST0334,53,Male,95499,40,10,78.83,788.3,44,Beauty,10,22,67,2,At-Risk / Older Customers
+CUST0335,50,Female,72139,36,10,30.22,302.2,23,Apparel,10,15,14,2,At-Risk / Older Customers
+CUST0336,21,Female,39442,18,15,53.53,802.95,26,Electronics,15,25,42,1,Budget Customers
+CUST0337,50,Male,77661,40,8,77.09,616.72,43,Electronics,8,18,77,2,At-Risk / Older Customers
+CUST0338,31,Female,47577,48,9,26.57,239.13,48,Sports,9,14,12,1,Budget Customers
+CUST0339,38,Female,99264,71,48,113.02,5424.96,12,Electronics,48,106,55,0,High-Value Customers
+CUST0340,65,Male,59548,35,10,49.22,492.2,44,Electronics,10,24,20,2,At-Risk / Older Customers
+CUST0341,37,Male,50244,16,15,36.05,540.75,50,Apparel,15,29,20,1,Budget Customers
+CUST0342,25,Male,31705,87,31,54.74,1696.94,17,Home & Garden,31,66,2,3,Young High-Spenders
+CUST0343,24,Male,42567,86,24,46.34,1112.16,14,Apparel,24,53,11,3,Young High-Spenders
+CUST0344,20,Male,38338,94,35,30.32,1061.2,18,Electronics,35,79,19,3,Young High-Spenders
+CUST0345,34,Male,97736,95,60,180.71,10842.6,10,Apparel,60,99,60,0,High-Value Customers
+CUST0346,50,Male,47173,40,13,63.45,824.85,27,Electronics,13,15,42,1,Budget Customers
+CUST0347,65,Male,52497,19,16,10.0,160.0,49,Electronics,16,26,34,2,At-Risk / Older Customers
+CUST0348,29,Female,29076,81,39,42.41,1653.99,9,Apparel,39,79,20,3,Young High-Spenders
+CUST0349,68,Male,74438,40,20,60.12,1202.4,28,Home & Garden,20,34,18,2,At-Risk / Older Customers
+CUST0350,39,Female,114617,100,45,123.61,5562.45,17,Electronics,45,96,41,0,High-Value Customers
+CUST0351,39,Male,39972,45,22,52.81,1161.82,46,Apparel,22,35,29,1,Budget Customers
+CUST0352,63,Female,70652,35,2,54.07,108.14,63,Apparel,2,3,36,2,At-Risk / Older Customers
+CUST0353,47,Male,50794,36,23,63.6,1462.8,33,Sports,23,31,22,1,Budget Customers
+CUST0354,55,Male,68890,25,10,44.83,448.3,43,Sports,10,21,72,2,At-Risk / Older Customers
+CUST0355,55,Female,54442,27,19,30.53,580.07,43,Beauty,19,35,33,2,At-Risk / Older Customers
+CUST0356,62,Female,69495,34,8,56.07,448.56,56,Electronics,8,11,45,2,At-Risk / Older Customers
+CUST0357,68,Female,42348,16,12,35.73,428.76,36,Electronics,12,18,21,2,At-Risk / Older Customers
+CUST0358,25,Male,34382,84,34,40.25,1368.5,8,Apparel,34,73,5,3,Young High-Spenders
+CUST0359,44,Male,80255,81,32,111.12,3555.84,8,Apparel,32,56,50,0,High-Value Customers
+CUST0360,44,Female,101900,79,35,122.2,4277.0,9,Apparel,35,49,37,0,High-Value Customers
+CUST0361,51,Female,53596,13,13,44.52,578.76,42,Beauty,13,31,56,2,At-Risk / Older Customers
+CUST0362,38,Female,96996,74,39,96.71,3771.69,9,Beauty,39,81,38,0,High-Value Customers
+CUST0363,47,Female,58730,31,14,30.47,426.58,66,Beauty,14,34,20,2,At-Risk / Older Customers
+CUST0364,50,Male,97488,38,11,67.37,741.07,65,Apparel,11,18,21,2,At-Risk / Older Customers
+CUST0365,45,Female,84422,93,39,107.84,4205.76,9,Home & Garden,39,68,68,0,High-Value Customers
+CUST0366,64,Male,88703,29,12,52.67,632.04,34,Apparel,12,28,41,2,At-Risk / Older Customers
+CUST0367,50,Male,93443,27,9,54.0,486.0,88,Electronics,9,16,92,2,At-Risk / Older Customers
+CUST0368,22,Male,78281,37,16,17.25,276.0,62,Home & Garden,16,33,9,1,Budget Customers
+CUST0369,65,Female,73251,19,8,43.25,346.0,50,Electronics,8,11,49,2,At-Risk / Older Customers
+CUST0370,36,Male,36775,52,9,43.31,389.79,58,Apparel,9,15,17,1,Budget Customers
+CUST0371,21,Male,27820,77,35,52.91,1851.85,12,Apparel,35,44,14,3,Young High-Spenders
+CUST0372,52,Female,28465,50,17,35.38,601.46,27,Home & Garden,17,23,13,1,Budget Customers
+CUST0373,66,Male,53022,58,11,46.88,515.68,8,Beauty,11,12,16,2,At-Risk / Older Customers
+CUST0374,34,Female,44534,26,10,29.98,299.8,44,Apparel,10,11,21,1,Budget Customers
+CUST0375,61,Male,36426,8,8,69.15,553.2,18,Beauty,8,19,50,2,At-Risk / Older Customers
+CUST0376,45,Female,79475,98,36,161.49,5813.64,10,Apparel,36,51,22,0,High-Value Customers
+CUST0377,47,Female,56523,43,17,98.89,1681.13,8,Apparel,17,34,44,1,Budget Customers
+CUST0378,46,Male,84251,87,39,137.27,5353.53,7,Home & Garden,39,88,51,0,High-Value Customers
+CUST0379,63,Male,47242,37,8,37.4,299.2,53,Home & Garden,8,14,85,2,At-Risk / Older Customers
+CUST0380,23,Male,36969,45,11,51.37,565.07,50,Sports,11,14,46,1,Budget Customers
+CUST0381,52,Male,42366,50,15,59.44,891.6,29,Electronics,15,31,32,1,Budget Customers
+CUST0382,58,Female,67079,29,10,65.04,650.4,58,Home & Garden,10,19,64,2,At-Risk / Older Customers
+CUST0383,54,Male,93671,39,12,50.89,610.68,46,Home & Garden,12,25,79,2,At-Risk / Older Customers
+CUST0384,41,Female,107520,99,33,143.11,4722.63,3,Sports,33,71,43,0,High-Value Customers
+CUST0385,46,Male,109931,80,46,144.28,6636.88,11,Electronics,46,113,34,0,High-Value Customers
+CUST0386,66,Female,71278,1,9,27.39,246.51,78,Beauty,9,17,75,2,At-Risk / Older Customers
+CUST0387,63,Female,77000,45,7,94.95,664.65,73,Home & Garden,7,11,55,2,At-Risk / Older Customers
+CUST0388,48,Female,112712,73,31,131.74,4083.94,7,Apparel,31,62,35,0,High-Value Customers
+CUST0389,52,Male,63346,36,16,31.44,503.04,12,Apparel,16,19,27,1,Budget Customers
+CUST0390,50,Male,16316,38,8,69.81,558.48,53,Apparel,8,18,25,1,Budget Customers
+CUST0391,69,Male,63955,27,17,43.0,731.0,43,Home & Garden,17,21,39,2,At-Risk / Older Customers
+CUST0392,38,Female,55987,44,6,25.6,153.6,38,Beauty,6,9,25,1,Budget Customers
+CUST0393,49,Female,67395,100,55,168.06,9243.3,10,Home & Garden,55,123,45,0,High-Value Customers
+CUST0394,40,Female,30721,41,16,21.37,341.92,45,Home & Garden,16,30,22,1,Budget Customers
+CUST0395,50,Male,41382,21,8,97.75,782.0,68,Apparel,8,13,33,2,At-Risk / Older Customers
+CUST0396,20,Female,39860,64,35,42.93,1502.55,14,Electronics,35,61,19,3,Young High-Spenders
+CUST0397,35,Female,64256,71,34,181.15,6159.1,3,Electronics,34,78,14,0,High-Value Customers
+CUST0398,42,Male,38232,48,21,33.05,694.05,33,Apparel,21,33,37,1,Budget Customers
+CUST0399,59,Male,16953,34,15,46.74,701.1,32,Apparel,15,34,24,1,Budget Customers
+CUST0400,48,Female,40233,78,44,120.53,5303.32,10,Electronics,44,53,53,0,High-Value Customers
+CUST0401,20,Female,31574,81,25,46.9,1172.5,18,Apparel,25,54,12,3,Young High-Spenders
+CUST0402,57,Female,61202,32,12,19.0,228.0,77,Apparel,12,27,53,2,At-Risk / Older Customers
+CUST0403,63,Male,76382,41,5,45.81,229.05,55,Apparel,5,6,44,2,At-Risk / Older Customers
+CUST0404,41,Female,71024,27,12,43.07,516.84,21,Apparel,12,20,19,1,Budget Customers
+CUST0405,67,Male,49761,35,14,32.06,448.84,17,Electronics,14,18,27,2,At-Risk / Older Customers
+CUST0406,49,Male,125098,85,42,170.78,7172.76,4,Sports,42,87,68,0,High-Value Customers
+CUST0407,64,Male,73034,46,7,96.36,674.52,71,Beauty,7,12,71,2,At-Risk / Older Customers
+CUST0408,39,Female,48510,36,21,42.11,884.31,10,Home & Garden,21,41,10,1,Budget Customers
+CUST0409,40,Female,42212,44,14,58.28,815.92,10,Electronics,14,19,25,1,Budget Customers
+CUST0410,19,Female,16820,87,29,56.29,1632.41,10,Beauty,29,40,19,3,Young High-Spenders
+CUST0411,44,Male,60625,48,14,48.7,681.8,29,Beauty,14,16,34,1,Budget Customers
+CUST0412,59,Female,69742,56,11,45.42,499.62,20,Beauty,11,17,30,2,At-Risk / Older Customers
+CUST0413,19,Male,51759,11,9,35.75,321.75,35,Electronics,9,16,9,1,Budget Customers
+CUST0414,43,Female,97779,87,38,127.33,4838.54,14,Home & Garden,38,87,67,0,High-Value Customers
+CUST0415,34,Male,80328,78,44,139.26,6127.44,9,Beauty,44,89,56,0,High-Value Customers
+CUST0416,57,Male,41359,43,10,51.77,517.7,58,Home & Garden,10,17,59,2,At-Risk / Older Customers
+CUST0417,50,Male,44031,44,10,68.86,688.6,74,Home & Garden,10,24,39,2,At-Risk / Older Customers
+CUST0418,26,Male,39734,77,34,18.09,615.06,14,Apparel,34,71,8,3,Young High-Spenders
+CUST0419,60,Female,51483,47,11,29.32,322.52,38,Apparel,11,26,13,2,At-Risk / Older Customers
+CUST0420,65,Female,82629,26,1,52.5,52.5,44,Electronics,1,1,27,2,At-Risk / Older Customers
+CUST0421,56,Male,51438,31,13,66.26,861.38,50,Home & Garden,13,19,69,2,At-Risk / Older Customers
+CUST0422,46,Female,38113,29,9,13.72,123.48,34,Electronics,9,10,25,1,Budget Customers
+CUST0423,59,Male,68550,25,7,72.16,505.12,40,Apparel,7,14,75,2,At-Risk / Older Customers
+CUST0424,43,Female,29966,28,7,32.48,227.36,54,Apparel,7,8,30,1,Budget Customers
+CUST0425,52,Female,84676,35,6,53.38,320.28,48,Apparel,6,9,86,2,At-Risk / Older Customers
+CUST0426,67,Female,52048,38,12,96.59,1159.08,53,Electronics,12,22,74,2,At-Risk / Older Customers
+CUST0427,42,Male,79224,30,7,11.8,82.6,50,Home & Garden,7,13,1,2,At-Risk / Older Customers
+CUST0428,41,Female,82553,89,41,162.76,6673.16,10,Beauty,41,79,63,0,High-Value Customers
+CUST0429,30,Female,30715,29,11,52.45,576.95,53,Electronics,11,14,29,1,Budget Customers
+CUST0430,24,Male,62752,22,23,62.85,1445.55,51,Electronics,23,37,45,1,Budget Customers
+CUST0431,53,Male,45150,24,7,74.43,521.01,44,Electronics,7,13,75,2,At-Risk / Older Customers
+CUST0432,62,Female,90558,36,10,40.24,402.4,47,Beauty,10,24,84,2,At-Risk / Older Customers
+CUST0433,37,Female,105586,84,35,89.23,3123.05,5,Apparel,35,74,70,0,High-Value Customers
+CUST0434,18,Female,25793,42,20,21.18,423.6,42,Apparel,20,47,35,1,Budget Customers
+CUST0435,25,Female,35124,100,21,65.88,1383.48,14,Electronics,21,45,16,3,Young High-Spenders
+CUST0436,63,Female,76619,22,10,22.84,228.4,69,Home & Garden,10,19,65,2,At-Risk / Older Customers
+CUST0437,33,Male,102773,95,43,154.44,6640.92,6,Beauty,43,58,39,0,High-Value Customers
+CUST0438,31,Male,62801,61,13,40.69,528.97,26,Beauty,13,26,38,1,Budget Customers
+CUST0439,29,Male,41654,99,25,44.33,1108.25,16,Home & Garden,25,49,15,3,Young High-Spenders
+CUST0440,68,Female,41764,26,19,50.82,965.58,26,Electronics,19,36,40,2,At-Risk / Older Customers
+CUST0441,40,Male,62552,42,15,48.31,724.65,27,Electronics,15,26,24,1,Budget Customers
+CUST0442,32,Female,15000,53,7,62.55,437.85,35,Electronics,7,12,21,1,Budget Customers
+CUST0443,45,Female,35583,35,22,10.0,220.0,59,Apparel,22,34,28,1,Budget Customers
+CUST0444,51,Female,26894,23,23,25.82,593.86,22,Electronics,23,42,37,1,Budget Customers
+CUST0445,19,Male,50078,25,16,24.61,393.76,56,Apparel,16,22,36,1,Budget Customers
+CUST0446,49,Female,52980,45,23,40.0,920.0,22,Apparel,23,51,29,1,Budget Customers
+CUST0447,40,Male,76290,24,13,46.25,601.25,39,Sports,13,17,12,1,Budget Customers
+CUST0448,39,Female,61827,74,15,26.44,396.6,16,Home & Garden,15,18,27,1,Budget Customers
+CUST0449,68,Male,61558,47,14,31.16,436.24,23,Beauty,14,23,34,2,At-Risk / Older Customers
+CUST0450,42,Male,58706,16,22,48.61,1069.42,60,Home & Garden,22,44,7,1,Budget Customers
+CUST0451,39,Female,24512,37,17,66.95,1138.15,50,Electronics,17,29,21,1,Budget Customers
+CUST0452,39,Male,29604,58,10,64.43,644.3,35,Home & Garden,10,14,43,1,Budget Customers
+CUST0453,66,Male,80183,28,8,53.18,425.44,66,Apparel,8,15,61,2,At-Risk / Older Customers
+CUST0454,69,Female,61092,28,10,17.43,174.3,66,Home & Garden,10,15,40,2,At-Risk / Older Customers
+CUST0455,59,Female,52700,13,4,32.89,131.56,49,Apparel,4,9,99,2,At-Risk / Older Customers
+CUST0456,23,Female,37111,42,17,41.97,713.49,38,Sports,17,40,9,1,Budget Customers
+CUST0457,32,Female,66763,67,6,24.64,147.84,35,Apparel,6,10,12,1,Budget Customers
+CUST0458,60,Female,77589,22,16,83.81,1340.96,63,Apparel,16,24,80,2,At-Risk / Older Customers
+CUST0459,54,Male,61588,31,10,41.17,411.7,52,Sports,10,21,25,2,At-Risk / Older Customers
+CUST0460,50,Male,46345,21,9,58.49,526.41,89,Electronics,9,10,32,2,At-Risk / Older Customers
+CUST0461,25,Male,40055,94,41,43.93,1801.13,17,Home & Garden,41,72,15,3,Young High-Spenders
+CUST0462,61,Female,72932,29,11,10.0,110.0,70,Home & Garden,11,17,62,2,At-Risk / Older Customers
+CUST0463,61,Female,66662,50,7,51.94,363.58,89,Beauty,7,16,43,2,At-Risk / Older Customers
+CUST0464,22,Male,29498,78,34,53.12,1806.08,8,Sports,34,37,8,3,Young High-Spenders
+CUST0465,56,Male,60889,29,11,68.36,751.96,33,Sports,11,20,81,2,At-Risk / Older Customers
+CUST0466,21,Female,37525,93,32,66.52,2128.64,17,Electronics,32,68,20,3,Young High-Spenders
+CUST0467,23,Male,40222,79,41,63.34,2596.94,17,Beauty,41,72,4,3,Young High-Spenders
+CUST0468,62,Female,25675,44,15,30.79,461.85,42,Home & Garden,15,18,43,2,At-Risk / Older Customers
+CUST0469,49,Female,55431,22,14,27.93,391.02,34,Home & Garden,14,34,19,1,Budget Customers
+CUST0470,69,Female,62835,17,9,48.79,439.11,16,Electronics,9,16,101,2,At-Risk / Older Customers
+CUST0471,47,Male,111775,81,40,114.85,4594.0,16,Home & Garden,40,78,70,0,High-Value Customers
+CUST0472,64,Female,72350,40,10,33.27,332.7,53,Sports,10,14,62,2,At-Risk / Older Customers
+CUST0473,52,Female,63181,27,9,58.38,525.42,60,Sports,9,15,38,2,At-Risk / Older Customers
+CUST0474,57,Female,59244,17,12,17.89,214.68,77,Apparel,12,20,87,2,At-Risk / Older Customers
+CUST0475,69,Female,65467,3,8,58.72,469.76,44,Electronics,8,9,49,2,At-Risk / Older Customers
+CUST0476,33,Female,67952,49,10,16.04,160.4,35,Apparel,10,12,21,1,Budget Customers
+CUST0477,30,Female,52442,31,17,69.03,1173.51,52,Beauty,17,38,23,1,Budget Customers
+CUST0478,67,Male,42252,34,20,30.59,611.8,40,Home & Garden,20,28,24,2,At-Risk / Older Customers
+CUST0479,59,Female,37473,19,16,39.08,625.28,47,Apparel,16,21,17,2,At-Risk / Older Customers
+CUST0480,47,Female,63312,26,23,13.79,317.17,46,Electronics,23,41,29,1,Budget Customers
+CUST0481,36,Male,74088,89,52,83.5,4342.0,12,Apparel,52,113,18,0,High-Value Customers
+CUST0482,34,Female,70686,100,34,114.78,3902.52,9,Apparel,34,40,72,0,High-Value Customers
+CUST0483,36,Female,53366,74,54,205.73,11109.42,9,Sports,54,103,33,0,High-Value Customers
+CUST0484,45,Female,76437,63,18,27.81,500.58,39,Home & Garden,18,22,22,1,Budget Customers
+CUST0485,43,Male,49962,61,19,23.84,452.96,60,Apparel,19,21,27,1,Budget Customers
+CUST0486,54,Male,55305,61,9,39.46,355.14,32,Apparel,9,10,5,2,At-Risk / Older Customers
+CUST0487,43,Female,96934,100,21,149.03,3129.63,12,Electronics,21,47,49,0,High-Value Customers
+CUST0488,40,Female,43303,20,16,28.65,458.4,7,Sports,16,20,38,1,Budget Customers
+CUST0489,26,Male,44583,80,31,66.11,2049.41,16,Apparel,31,36,17,3,Young High-Spenders
+CUST0490,29,Female,40537,59,16,42.91,686.56,20,Apparel,16,27,27,1,Budget Customers
+CUST0491,18,Female,26680,73,25,34.01,850.25,25,Apparel,25,57,19,3,Young High-Spenders
+CUST0492,18,Female,54203,67,30,30.6,918.0,11,Home & Garden,30,44,6,3,Young High-Spenders
+CUST0493,64,Female,88593,26,13,72.08,937.04,94,Home & Garden,13,21,30,2,At-Risk / Older Customers
+CUST0494,51,Male,88888,41,7,80.14,560.98,65,Home & Garden,7,8,55,2,At-Risk / Older Customers
+CUST0495,49,Male,73521,77,60,150.02,9001.2,13,Apparel,60,103,38,0,High-Value Customers
+CUST0496,65,Male,33302,56,8,33.77,270.16,40,Apparel,8,15,25,2,At-Risk / Older Customers
+CUST0497,42,Female,86418,88,46,172.04,7913.84,6,Electronics,46,87,44,0,High-Value Customers
+CUST0498,57,Male,87921,38,5,67.03,335.15,30,Home & Garden,5,7,60,2,At-Risk / Older Customers
+CUST0499,62,Male,98466,20,7,75.28,526.96,36,Electronics,7,10,47,2,At-Risk / Older Customers
+CUST0500,18,Male,40964,73,28,61.16,1712.48,17,Home & Garden,28,34,13,3,Young High-Spenders
